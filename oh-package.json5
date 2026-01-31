@@ -1,0 +1,1 @@
+{"name": "keytone", "version": "1.1.0", "description": "HarmonyOS 按键音管理库，提供音频播放管理及 UI 开关组件。", "main": "Index.ets", "author": "万少", "email": "yeah126139163@163.com", "license": "Apache-2.0", "keywords": ["HarmonyOS", "ArkTS", "Audio", "KeyTone", "UI"], "dependencies": {}}

@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "keytone",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}
