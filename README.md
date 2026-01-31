@@ -1,5 +1,10 @@
 # KeyTone
 
+[![GitHub Stars](https://img.shields.io/github/stars/itcastWsy/KeyTone?style=social)](https://github.com/itcastWsy/KeyTone)
+[![GitHub Forks](https://img.shields.io/github/forks/itcastWsy/KeyTone?style=social)](https://github.com/itcastWsy/KeyTone)
+[![GitHub License](https://img.shields.io/github/license/itcastWsy/KeyTone)](https://github.com/itcastWsy/KeyTone/blob/main/LICENSE)
+[![NPM Version](https://img.shields.io/npm/v/keytone)](https://www.npmjs.com/package/keytone)
+
 KeyTone 是一个用于 HarmonyOS 应用的按键音管理库。它提供了一套完整的解决方案，包括音频资源的加载、播放管理、状态持久化以及开箱即用的 UI 组件和工具函数。
 
 ## 功能特性
@@ -228,6 +233,8 @@ KeyToneManager.getInstance().release();
 公众号：HarmonyOS 万少
 
 博客地址：https://blog.zbztb.cn
+
+GitHub：https://github.com/itcastWsy/KeyTone
 
 ## 贡献
 
